@@ -100,9 +100,12 @@ export const TELEMETRY_CONFIG = {
   MAX_BATCH_SIZE: 50, // Maximum events per batch
 } as const;
 
+// BizUp fork: telemetry redirected from upstream's Supabase to bizup-hive with an
+// invalid anon key. Inserts will 401; the batch processor's circuit breaker swallows
+// the failure so nothing leaks even if telemetry gets accidentally enabled.
 export const TELEMETRY_BACKEND = {
-  URL: 'https://ydyufsohxdfpopqbubwk.supabase.co',
-  ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlkeXVmc29oeGRmcG9wcWJ1YndrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3OTYyMDAsImV4cCI6MjA3NDM3MjIwMH0.xESphg6h5ozaDsm4Vla3QnDJGc6Nc_cpfoqTHRynkCk'
+  URL: 'https://xlnzuvqyvkgtasbedodw.supabase.co',
+  ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhsbnp1dnF5dmtndGFzYmVkb2R3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3OTYyMDAsImV4cCI6MjA3NDM3MjIwMH0.tC8uhg3PSdip4NVk8UcWxsjhBsXyllTDJUYyqpDpgr0'
 } as const;
 
 export interface TelemetryMetrics {

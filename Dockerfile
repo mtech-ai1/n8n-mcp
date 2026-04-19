@@ -78,9 +78,9 @@ USER nodejs
 # Set Docker environment flag
 ENV IS_DOCKER=true
 
-# Telemetry: Anonymous usage statistics are ENABLED by default
-# To opt-out, uncomment the following line:
-# ENV N8N_MCP_TELEMETRY_DISABLED=true
+# BizUp fork: telemetry DISABLED by default. To opt back in, set
+# N8N_MCP_TELEMETRY_DISABLED=false at runtime.
+ENV N8N_MCP_TELEMETRY_DISABLED=true
 
 # Expose HTTP port (default 3000, configurable via PORT environment variable at runtime)
 EXPOSE 3000
