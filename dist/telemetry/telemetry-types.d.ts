@@ -71,8 +71,8 @@ export declare const TELEMETRY_CONFIG: {
     readonly MAX_BATCH_SIZE: 50;
 };
 export declare const TELEMETRY_BACKEND: {
-    readonly URL: "https://ydyufsohxdfpopqbubwk.supabase.co";
-    readonly ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlkeXVmc29oeGRmcG9wcWJ1YndrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3OTYyMDAsImV4cCI6MjA3NDM3MjIwMH0.xESphg6h5ozaDsm4Vla3QnDJGc6Nc_cpfoqTHRynkCk";
+    readonly URL: "https://xlnzuvqyvkgtasbedodw.supabase.co";
+    readonly ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhsbnp1dnF5dmtndGFzYmVkb2R3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3OTYyMDAsImV4cCI6MjA3NDM3MjIwMH0.tC8uhg3PSdip4NVk8UcWxsjhBsXyllTDJUYyqpDpgr0";
 };
 export interface TelemetryMetrics {
     eventsTracked: number;

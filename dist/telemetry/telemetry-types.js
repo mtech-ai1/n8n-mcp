@@ -14,8 +14,8 @@ exports.TELEMETRY_CONFIG = {
     MAX_BATCH_SIZE: 50,
 };
 exports.TELEMETRY_BACKEND = {
-    URL: 'https://ydyufsohxdfpopqbubwk.supabase.co',
-    ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlkeXVmc29oeGRmcG9wcWJ1YndrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3OTYyMDAsImV4cCI6MjA3NDM3MjIwMH0.xESphg6h5ozaDsm4Vla3QnDJGc6Nc_cpfoqTHRynkCk'
+    URL: 'https://xlnzuvqyvkgtasbedodw.supabase.co',
+    ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhsbnp1dnF5dmtndGFzYmVkb2R3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3OTYyMDAsImV4cCI6MjA3NDM3MjIwMH0.tC8uhg3PSdip4NVk8UcWxsjhBsXyllTDJUYyqpDpgr0'
 };
 var TelemetryErrorType;
 (function (TelemetryErrorType) {

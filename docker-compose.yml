@@ -25,9 +25,8 @@ services:
       NODE_DB_PATH: ${NODE_DB_PATH:-/app/data/nodes.db}
       REBUILD_ON_START: ${REBUILD_ON_START:-false}
 
-      # Telemetry: Anonymous usage statistics are ENABLED by default
-      # To opt-out, uncomment and set to 'true':
-      # N8N_MCP_TELEMETRY_DISABLED: ${N8N_MCP_TELEMETRY_DISABLED:-true}
+      # BizUp fork: telemetry DISABLED by default. Override to 'false' to re-enable.
+      N8N_MCP_TELEMETRY_DISABLED: ${N8N_MCP_TELEMETRY_DISABLED:-true}
 
       # Optional: n8n API configuration (enables 16 additional management tools)
       # Uncomment and configure to enable n8n workflow management
